@@ -3,6 +3,7 @@ numpy
 scipy
 matplotlib
 statsmodels>=0.15
+catboost==1.2.10
 openpyxl
 notebook
 ipykernel
