@@ -1,0 +1,33 @@
+[evaluation]
+train_end = 2011-09-29
+validation_end = 2011-10-27
+test_end = 2011-12-08
+horizon = 14
+origin_stride = 7
+min_history = 84
+activity_cutoffs = [0.20, 0.50]
+spike_quantile = 0.90
+seed = 42
+
+[deepar]
+lags_seq = [1, 7, 14]
+hidden_size = 32
+num_layers = 2
+dropout_rate = 0.1
+lr = 0.001
+batch_size = 128
+num_batches_per_epoch = 40
+epochs = 8
+num_samples = 300
+cpu_threads = 4
+
+[[deepar_candidates]]
+context_length = 28
+
+[[deepar_candidates]]
+context_length = 56
+
+[prophet]
+products_per_group = 2
+uncertainty_samples = 300
+changepoint_prior_scale = 0.05

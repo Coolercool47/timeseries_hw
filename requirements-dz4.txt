@@ -1,0 +1,9 @@
+gluonts[torch]==0.17.0
+torch==2.15.0
+prophet==1.5.0
+numpy
+pandas>=2.2,<3
+matplotlib
+openpyxl
+notebook
+ipykernel
