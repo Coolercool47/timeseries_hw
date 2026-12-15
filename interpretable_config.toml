@@ -1,0 +1,14 @@
+[model]
+contexts = [28, 56]
+hidden_size = 64
+steps = 800
+batch_size = 256
+learning_rate = 0.001
+cpu_threads = 2
+polynomial_degree = 1
+harmonics = 2
+
+[calendar]
+country = "GB"
+subdivision = "ENG"
+before_christmas = 21
